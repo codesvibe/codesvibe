@@ -1,52 +1,39 @@
-👋 Hi, My name is Muhammad Ramzan.
+<div align="center">
+  <img src="./assets/profile-banner.svg" alt="codesvibe — Computer Science Student and Aspiring Developer" width="100%" />
+  <h1>Hi, I'm Muhammad Ramzan 👋</h1>
+  <p>Computer science student from Pakistan · Aspiring developer</p>
+  <p>
+    <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+    <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+    <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+    <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+    <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+    <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  </p>
+  <sub>Technologies I'm learning</sub>
+</div>
 
-🚀 Computer Science Student | Developer in Progress
+## About me
 
-I'm a computer science student from Pakistan, currently learning programming and building practical projects.
+I'm a computer science student who enjoys turning programming lessons into practical projects. I'm exploring software development, web applications, AI and automation, with an interest in entrepreneurship and solving everyday problems.
 
-I'm interested in:
+## What I'm working toward
 
-- 💻 Software Development
-- 🤖 Artificial Intelligence
-- 🌐 Web Development
-- 📱 Automation & Tools
-- 🚀 Startups & Entrepreneurship
-- 💡 Building real-world solutions
+- Build 10+ practical projects to strengthen my programming skills.
+- Develop a useful web application from front end to database.
+- Get more comfortable with Python, Git and GitHub.
+- Learn how to work with APIs and databases.
+- Make my first open-source contributions.
 
-🛠️ Currently Learning
+## Explore my work
 
-- C / C++
-- Python
-- HTML & CSS
-- JavaScript
-- Git & GitHub
-- SQL
-- AI & APIs
+Browse my repositories for projects and experiments as I continue learning.
 
-📌 What I'm Building
+## Connect
 
-I'm focused on turning what I learn into small, practical projects instead of only following tutorials.
-
-My goal is to gradually build larger projects involving software, AI, automation and business.
-
-🎯 2026–2027 Goals
-
-- Build 10+ practical projects
-- Become comfortable with Git & GitHub
-- Learn Python properly
-- Build my first useful web application
-- Learn APIs and databases
-- Start contributing to open-source projects
-- Build projects that solve real problems
-
-📊 My Learning Philosophy
-
-«Learn → Build → Break → Fix → Improve → Repeat.»
-
-📫 Connect
-
-GitHub: "@codesvibe" (https://github.com/codesvibe)
+Find me on [GitHub](https://github.com/codesvibe).
 
 ---
 
-⭐ If you find one of my projects useful, feel free to star it!
+*Learn → Build → Break → Fix → Improve → Repeat*
