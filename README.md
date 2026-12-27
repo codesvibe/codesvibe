@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="codesvibe — Computer Science Student and Aspiring Developer" width="100%" />
-  <h1>Hi, I'm Muhammad Ramzan 👋</h1>
+  <img src="./assets/profile-banner.svg" alt="Ramzan Mahni — Computer Science Student and Aspiring Developer" width="100%" />
+  <h1>Hi, I'm Ramzan Mahni 👋</h1>
   <p>Computer science student from Pakistan · Aspiring developer</p>
   <p>
     <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
